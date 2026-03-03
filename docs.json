@@ -1,0 +1,129 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Better Auth Studio",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#3B82F6",
+    "light": "#60A5FA",
+    "dark": "#2563EB"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/Kinfe123/better-auth-studio"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Kinfe123/better-auth-studio"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "index",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/user-management",
+              "features/organization-management",
+              "features/session-management",
+              "features/event-tracking",
+              "features/developer-tools"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/overview",
+              "self-hosting/nextjs",
+              "self-hosting/express",
+              "self-hosting/other-frameworks",
+              "self-hosting/configuration"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/database-adapters",
+              "configuration/access-control",
+              "configuration/ip-geolocation",
+              "configuration/event-ingestion",
+              "configuration/metadata"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/cli-usage",
+              "guides/watch-mode",
+              "guides/bulk-operations",
+              "guides/custom-branding",
+              "guides/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "CLI Commands",
+            "pages": [
+              "api/cli/start",
+              "api/cli/init"
+            ]
+          },
+          {
+            "group": "Framework Adapters",
+            "pages": [
+              "api/adapters/nextjs",
+              "api/adapters/express",
+              "api/adapters/hono",
+              "api/adapters/svelte-kit",
+              "api/adapters/remix",
+              "api/adapters/nuxt",
+              "api/adapters/solid-start",
+              "api/adapters/tanstack-start",
+              "api/adapters/astro",
+              "api/adapters/elysia"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/config/studio-config",
+              "api/config/access-config",
+              "api/config/metadata-config",
+              "api/config/events-config"
+            ]
+          },
+          {
+            "group": "Event Ingestion",
+            "pages": [
+              "api/events/providers",
+              "api/events/helpers",
+              "api/events/types"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/utilities/hook-injector",
+              "api/utilities/event-ingestion"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
